@@ -144,4 +144,9 @@
 	"nix-command"
 	"flakes"
   ];
+
+  # Deshabilitar por completo el subsistema de KDE Wallet
+security.pam.services.kwallet.enable = false;
+# Desactivar los agentes de SSH que intentan abrir ventanas gráficas de contraseña
+programs.ssh.startAgent = false;
 }

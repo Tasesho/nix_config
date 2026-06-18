@@ -5,5 +5,6 @@
     
     git
     pciutils
+    gh
   ];
 }
