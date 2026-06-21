@@ -5,5 +5,8 @@
     vscode
     obsidian
     vesktop
+     	nicotine-plus
+      localsend
+      haruna
   ];
 }

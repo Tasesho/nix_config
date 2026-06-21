@@ -15,6 +15,7 @@
       ./modules/fonts.nix
       ./modules/gaming.nix
       ./modules/desktop-apps.nix
+      ./modules/sddm.nix
     ];
 
   # Bootloader.
@@ -144,6 +145,12 @@
 	"nix-command"
 	"flakes"
   ];
+
+hardware.bluetooth = {
+  enable = true;
+  powerOnBoot = false;
+};
+services.gvfs.enable = true;
 
   # Deshabilitar por completo el subsistema de KDE Wallet
 security.pam.services.kwallet.enable = false;

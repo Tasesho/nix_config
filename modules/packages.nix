@@ -6,5 +6,12 @@
     git
     pciutils
     gh
+    tree
+    fortune
+    android-tools
+    usbutils
+    gvfs
+    mtpfs
+    jmtpfs
   ];
 }
